@@ -1,0 +1,13 @@
+{
+  "queries": [
+    "가",
+    "가"
+  ],
+  "testProduct": {
+    "id": "example-bag",
+    "label": "가방"
+  },
+  "expectedIdsForEachQuery": [
+    "example-bag"
+  ]
+}
